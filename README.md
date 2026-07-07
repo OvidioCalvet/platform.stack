@@ -1,2 +1,7 @@
-# platform.stack
-a self-hosted platform engineering lab built on k3s, featuring Kubernetes, GitOps, observability, networking, automation, and AI services that power my personal website and APIs.
+<div align="center">
+    <br>
+        <h3>
+        <b>platform.stack</b>
+        </h3>
+    <br>
+</div>
